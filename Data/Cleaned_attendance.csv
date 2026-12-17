@@ -1,0 +1,21 @@
+﻿Emp_ID,Emp_Name,Department,Location,Shift,Attendance_Date,Check_In,Check_Out,Status,Resigned_Flag,Shift_Start_Time,Working_Hours,Late_Login_Status,Overtime_Hours
+EMP101,Arjun Kumar,IT,Chennai,Morning,2026-11-01,09:25,18:10,Present,No,09:30:00 AM,8.75,On Time,0.75
+EMP102,Priya Nair,HR,Chennai,General,2026-11-01,09:45,18:30,Present,No,09:30:00 AM,8.75,Late,0.75
+EMP103,Karthik Raja,Sales,Bengaluru,Morning,2026-11-01,09:15,19:45,Present,No,09:30:00 AM,10.5,On Time,2.5
+EMP104,Divya S,Finance,Chennai,General,2026-11-01,,,Absent,No,09:30:00 AM,0,N/A,0
+EMP105,Suresh Babu,Operations,Hyderabad,Night,2026-11-01,21:05,06:30,Present,Yes,09:00:00 PM,9.42,Late,1.42
+EMP106,Meena Kumari,Sales,Bengaluru,Morning,2026-11-01,10:05,18:20,Present,Yes,09:30:00 AM,8.25,Late,0.25
+EMP107,Vikram Raj,IT,Chennai,Morning,2026-11-01,09:20,20:00,Present,No,09:30:00 AM,10.67,On Time,2.67
+EMP108,Anitha R,Operations,Hyderabad,Night,2026-11-01,21:20,05:45,Present,No,09:00:00 PM,8.42,Late,0.42
+EMP109,Ramesh K,HR,Chennai,General,2026-11-01,,,Leave,No,09:30:00 AM,0,N/A,0
+EMP110,Sneha V,Sales,Bengaluru,Morning,2026-11-01,09:50,19:30,Present,Yes,09:30:00 AM,9.67,Late,1.67
+EMP101,Arjun Kumar,IT,Chennai,Morning,2026-11-02,09:30,18:00,Present,No,09:30:00 AM,8.5,On Time,0.5
+EMP102,Priya Nair,HR,Chennai,General,2026-11-02,09:55,18:15,Present,No,09:30:00 AM,8.33,Late,0.33
+EMP103,Karthik Raja,Sales,Bengaluru,Morning,2026-11-02,09:10,20:10,Present,No,09:30:00 AM,11,On Time,3
+EMP104,Divya S,Finance,Chennai,General,2026-11-02,09:28,18:05,Present,No,09:30:00 AM,8.62,On Time,0.62
+EMP105,Suresh Babu,Operations,Hyderabad,Night,2026-11-02,,,Absent,Yes,09:00:00 PM,0,N/A,0
+EMP106,Meena Kumari,Sales,Bengaluru,Morning,2026-11-02,10:15,18:00,Present,Yes,09:30:00 AM,7.75,Late,0
+EMP107,Vikram Raj,IT,Chennai,Morning,2026-11-02,09:18,18:45,Present,No,09:30:00 AM,9.45,On Time,1.45
+EMP108,Anitha R,Operations,Hyderabad,Night,2026-11-02,20:55,06:15,Present,No,09:00:00 PM,9.33,On Time,1.33
+EMP109,Ramesh K,HR,Chennai,General,2026-11-02,09:32,18:10,Present,No,09:30:00 AM,8.63,Late,0.63
+EMP110,Sneha V,Sales,Bengaluru,Morning,2026-11-02,10:00,19:00,Present,Yes,09:30:00 AM,9,Late,1
